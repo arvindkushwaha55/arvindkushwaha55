@@ -18,7 +18,7 @@ Every day I learn something new. Every day my skills get sharper, stronger and m
 I don't wait until I feel "ready". I build, I break, I understand, I improve — and then I show up again tomorrow and do it better. Anyone can learn for an exam. I learn to ship.
 
 > **Still learning every day — and that's my weapon, not my weakness.**
- > Yesterday's version of me couldn't build what I shipped today.
+> Yesterday's version of me couldn't build what I shipped today.
 > Give me a problem I don't know how to solve yet — that's exactly where I do my best work.
 
 ---
@@ -28,6 +28,7 @@ I don't wait until I feel "ready". I build, I break, I understand, I improve —
 | Project | What it is | Link |
 |---|---|---|
 | **PREDICAI** | Predictive maintenance platform — LSTM model, Rust edge API and a live dashboard | [Repo](https://github.com/arvindkushwaha55/PREDICAI) · [Live](https://arvindkushwaha55.github.io/PREDICAI/) |
+| **Ekido** | Decentralised GPU / ML training platform — I contribute across core, contracts, coordinator and platform | Org work — private repos |
 | **Campora** | Campus social app, built and shipped end to end | [Repo](https://github.com/arvindkushwaha55/campora) · [Live](https://arvindkushwaha55.github.io/campora/) |
 | **SENTIQX** | AI work companion for Windows — Tauri desktop app | [Repo](https://github.com/arvindkushwaha55/SENTIQX) |
 | **Vyana** | Healthcare product — I work on its web + mobile UI | [Website](https://vyanahealth.app) |
@@ -43,6 +44,18 @@ I don't wait until I feel "ready". I build, I break, I understand, I improve —
 - Rust edge API serving the same model, verified to match the Python prediction exactly
 - Experiments across **10 datasets** with honest results — including the approaches that failed
 - Live dashboard with fleet views, diagnostics and explainability
+
+### Ekido — Decentralised GPU / ML Training Platform
+*Solidity · Foundry · Python*
+
+Ekido grew out of the GPUChain contracts work (below). I work in its organisation across core, contracts, coordinator and platform code — everything listed here is merged work, nothing in-progress dressed up as done.
+
+- Proof-anchor contract and per-job encryption keys
+- Verifier key release in the coordinator
+- Payment test matrix — **7/8 passing**
+- Rate limiting and quorum alerts
+- PII and assistant test sets, and distillation platform work
+- DPDP / RBI compliance drafts and the week-one report
 
 ### [Campora](https://github.com/arvindkushwaha55/campora) — Campus Social App · [Live ↗](https://arvindkushwaha55.github.io/campora/)
 *Next.js 15 · React 19 · TypeScript · Tailwind CSS v4 · Supabase*
